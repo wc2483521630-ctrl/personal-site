@@ -1,0 +1,22 @@
+---
+permalink: /travel/
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Travel · Personal website</title><link rel="stylesheet" href="{{ '/site.css' | relative_url }}"><link rel="alternate" hreflang="en" href="{{ '/travel/' | relative_url }}"><link rel="alternate" hreflang="zh-Hans" href="{{ '/zh/travel/' | relative_url }}"></head><body>
+<a class="skip" href="#main-en-travel">Skip to content</a><header class="mast wrap"><a class="brand" href="{{ '/' | relative_url }}"><span class="mark" aria-hidden="true">CW</span> Chen Wang</a><div class="mast-right">
+<nav aria-label="Main navigation">
+<a href="{{ '/research/' | relative_url }}">Research</a>
+<a href="{{ '/about/' | relative_url }}">About</a>
+<a href="{{ '/reading/' | relative_url }}">Reading</a>
+<a href="{{ '/travel/' | relative_url }}" aria-current="page">Travel</a>
+<a href="{{ '/notes/' | relative_url }}">Notes</a>
+</nav>
+<nav class="languages" aria-label="Language">
+<a href="{{ '/travel/' | relative_url }}" lang="en" hreflang="en" aria-current="true">EN</a>
+<a href="{{ '/zh/travel/' | relative_url }}" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+<a href="{{ '/ja/' | relative_url }}" lang="ja" hreflang="ja">日本語</a>
+<a href="{{ '/ko/' | relative_url }}" lang="ko" hreflang="ko">한국어</a>
+</nav></div></header><main id="main-en-travel" class="wrap" tabindex="-1">
+<article class="page"><header class="page-head"><p class="eyebrow">04 / Places</p><h1>Travel</h1><p class="lede">A place for trips, walks, and photographs.</p></header><div class="content">{% assign entries = site.categories['travel'] %}{% assign has_entries = false %}{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'en' %}{% assign has_entries = true %}{% endif %}{% endfor %}
+{% if has_entries %}<div class="list">{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'en' %}<article class="row"><div class="kicker">{{ post.date | date: "%Y-%m" }}</div><div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div></article>{% endif %}{% endfor %}</div>{% endif %}{% unless has_entries %}<p class="bare">I’ll add the first travel entry here.</p>{% endunless %}</div></article></main><footer class="foot wrap"><span>Chen Wang · Personal website</span><a href="{{ '/' | relative_url }}">Back to home ↑</a></footer>
+</body></html>

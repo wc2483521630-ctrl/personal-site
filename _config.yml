@@ -1,0 +1,5 @@
+title: Chen Wang
+description: Logic, philosophy, and projects at Shandong University.
+markdown: kramdown
+permalink: /journal/:categories/:year-:month-:day-:title/
+exclude: [README.md]
