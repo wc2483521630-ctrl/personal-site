@@ -1,20 +1,6 @@
 ---
 permalink: /zh/reading/
 ---
-<!doctype html>
-<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>阅读 · Personal website</title><link rel="stylesheet" href="{{ '/site.css' | relative_url }}"><link rel="alternate" hreflang="en" href="{{ '/reading/' | relative_url }}"><link rel="alternate" hreflang="zh-Hans" href="{{ '/zh/reading/' | relative_url }}"></head><body>
-<a class="skip" href="#main-zh-reading">跳到正文</a><header class="mast wrap"><a class="brand" href="{{ '/zh/' | relative_url }}"><span class="mark" aria-hidden="true">CW</span> 王晨</a><div class="mast-right">
-<nav aria-label="主导航">
-<a href="{{ '/zh/research/' | relative_url }}">研究</a>
-<a href="{{ '/zh/about/' | relative_url }}">关于我</a>
-<a href="{{ '/zh/reading/' | relative_url }}" aria-current="page">阅读</a>
-<a href="{{ '/zh/travel/' | relative_url }}">旅行</a>
-<a href="{{ '/zh/notes/' | relative_url }}">随记</a>
-</nav>
-<nav class="languages" aria-label="语言">
-<a href="{{ '/reading/' | relative_url }}" lang="en" hreflang="en">English</a>
-<a href="{{ '/zh/reading/' | relative_url }}" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">中文</a>
-</nav></div></header><main id="main-zh-reading" class="wrap" tabindex="-1">
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10101a"><title>阅读 · 王晨</title><link rel="stylesheet" href="{{ '/chen-system.css' | relative_url }}"></head><body class="inner"><header class="site-head shell"><a class="signature" href="{{ '/zh/' | relative_url }}"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2 28 15 15 28 2 15Z M2 15h26M15 2v26" fill="none" stroke="currentColor"/><circle cx="15" cy="15" r="2.6" fill="currentColor"/></svg>王晨</a><nav class="site-nav" aria-label="主导航"><a href="{{ '/zh/' | relative_url }}">首页</a><a href="{{ '/zh/research/' | relative_url }}">研究</a><a href="{{ '/zh/about/' | relative_url }}">关于</a><a href="{{ '/zh/reading/' | relative_url }}" aria-current="page">阅读</a><a href="{{ '/zh/travel/' | relative_url }}">旅行</a><a href="{{ '/zh/notes/' | relative_url }}">随想</a><a href="{{ '/journal/' | relative_url }}?lang=zh">日志</a><a href="{{ '/proof-exhibits/' | relative_url }}?lang=zh">展台</a></nav><a class="switch" href="{{ '/reading/' | relative_url }}" hreflang="en">EN</a></header><main id="main-zh-reading" class="shell interior" tabindex="-1">
 <article class="page"><header class="page-head"><p class="eyebrow">03 / 书与讨论</p><h1>阅读</h1><p class="lede">我在读的书、共读时留下的问题，还有想记下来的笔记。</p></header><div class="content"><p><a href="{{ '/journal/' | relative_url }}?lang=zh&amp;category=reading">打开图文读书笔记 ↗</a></p><h2>生命与死亡哲学共读</h2><p>有一个问题反复回到我们的讨论中：如果一个人不会体验到自己的死亡，死亡还能对这个人构成坏处吗？</p><div class="list"><section class="row"><div class="kicker">柏拉图</div><div><h3>《申辩》与《斐多》</h3><p>我们谈过苏格拉底为什么用无梦之眠来类比死亡，也讨论了他对灵魂和谐说的反驳依赖什么前提。</p></div></section><section class="row"><div class="kicker">谢利·卡根</div><div><h3>《死亡》</h3><p>我们区分了临终的痛苦与失去未来的坏处，也聊到：时间有限，是放弃一件长期计划的理由，还是现在就该开始的理由？</p></div></section></div><h2>另外在读</h2><p>休谟《人性论》和《周易》是我在慢慢读的两部书。读书笔记会陆续放在这里。</p>{% assign entries = site.categories['reading'] %}{% assign has_entries = false %}{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'zh' %}{% assign has_entries = true %}{% endif %}{% endfor %}
-{% if has_entries %}<div class="list">{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'zh' %}<article class="row"><div class="kicker">{{ post.date | date: "%Y-%m" }}</div><div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div></article>{% endif %}{% endfor %}</div>{% endif %}</div></article></main><footer class="foot wrap"><span>王晨 · 个人网站</span><a href="{{ '/zh/' | relative_url }}">返回首页 ↑</a></footer>
-</body></html>
+{% if has_entries %}<div class="list">{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'zh' %}<article class="row"><div class="kicker">{{ post.date | date: "%Y-%m" }}</div><div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div></article>{% endif %}{% endfor %}</div>{% endif %}</div></article></main><footer class="site-foot shell"><a href="{{ '/zh/' | relative_url }}">王晨 · 首页</a><span>© 2026</span></footer></body></html>

@@ -1,20 +1,6 @@
 ---
 permalink: /zh/notes/
 ---
-<!doctype html>
-<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>随记 · Personal website</title><link rel="stylesheet" href="{{ '/site.css' | relative_url }}"><link rel="alternate" hreflang="en" href="{{ '/notes/' | relative_url }}"><link rel="alternate" hreflang="zh-Hans" href="{{ '/zh/notes/' | relative_url }}"></head><body>
-<a class="skip" href="#main-zh-notes">跳到正文</a><header class="mast wrap"><a class="brand" href="{{ '/zh/' | relative_url }}"><span class="mark" aria-hidden="true">CW</span> 王晨</a><div class="mast-right">
-<nav aria-label="主导航">
-<a href="{{ '/zh/research/' | relative_url }}">研究</a>
-<a href="{{ '/zh/about/' | relative_url }}">关于我</a>
-<a href="{{ '/zh/reading/' | relative_url }}">阅读</a>
-<a href="{{ '/zh/travel/' | relative_url }}">旅行</a>
-<a href="{{ '/zh/notes/' | relative_url }}" aria-current="page">随记</a>
-</nav>
-<nav class="languages" aria-label="语言">
-<a href="{{ '/notes/' | relative_url }}" lang="en" hreflang="en">English</a>
-<a href="{{ '/zh/notes/' | relative_url }}" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">中文</a>
-</nav></div></header><main id="main-zh-notes" class="wrap" tabindex="-1">
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10101a"><title>随想 · 王晨</title><link rel="stylesheet" href="{{ '/chen-system.css' | relative_url }}"></head><body class="inner"><header class="site-head shell"><a class="signature" href="{{ '/zh/' | relative_url }}"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2 28 15 15 28 2 15Z M2 15h26M15 2v26" fill="none" stroke="currentColor"/><circle cx="15" cy="15" r="2.6" fill="currentColor"/></svg>王晨</a><nav class="site-nav" aria-label="主导航"><a href="{{ '/zh/' | relative_url }}">首页</a><a href="{{ '/zh/research/' | relative_url }}">研究</a><a href="{{ '/zh/about/' | relative_url }}">关于</a><a href="{{ '/zh/reading/' | relative_url }}">阅读</a><a href="{{ '/zh/travel/' | relative_url }}">旅行</a><a href="{{ '/zh/notes/' | relative_url }}" aria-current="page">随想</a><a href="{{ '/journal/' | relative_url }}?lang=zh">日志</a><a href="{{ '/proof-exhibits/' | relative_url }}?lang=zh">展台</a></nav><a class="switch" href="{{ '/notes/' | relative_url }}" hreflang="en">EN</a></header><main id="main-zh-notes" class="shell interior" tabindex="-1">
 <article class="page"><header class="page-head"><p class="eyebrow">05 / 日常笔记</p><h1>随记</h1><p class="lede">短一点的想法、还没想清楚的问题，或想记下来的一件事。</p></header><div class="content"><p><a href="{{ '/journal/' | relative_url }}?lang=zh&amp;category=notes">打开图文随记 ↗</a></p><p>有些从研究或书里来，有些只是当天想到的。较完整的读书笔记放在<a href="{{ '/zh/reading/' | relative_url }}">阅读页</a>。</p>{% assign entries = site.categories['notes'] %}{% assign has_entries = false %}{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'zh' %}{% assign has_entries = true %}{% endif %}{% endfor %}
-{% if has_entries %}<div class="list">{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'zh' %}<article class="row"><div class="kicker">{{ post.date | date: "%Y-%m" }}</div><div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div></article>{% endif %}{% endfor %}</div>{% endif %}</div></article></main><footer class="foot wrap"><span>王晨 · 个人网站</span><a href="{{ '/zh/' | relative_url }}">返回首页 ↑</a></footer>
-</body></html>
+{% if has_entries %}<div class="list">{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'zh' %}<article class="row"><div class="kicker">{{ post.date | date: "%Y-%m" }}</div><div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div></article>{% endif %}{% endfor %}</div>{% endif %}</div></article></main><footer class="site-foot shell"><a href="{{ '/zh/' | relative_url }}">王晨 · 首页</a><span>© 2026</span></footer></body></html>
