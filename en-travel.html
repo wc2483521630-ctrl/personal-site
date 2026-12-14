@@ -12,10 +12,8 @@ permalink: /travel/
 <a href="{{ '/notes/' | relative_url }}">Notes</a>
 </nav>
 <nav class="languages" aria-label="Language">
-<a href="{{ '/travel/' | relative_url }}" lang="en" hreflang="en" aria-current="true">EN</a>
+<a href="{{ '/travel/' | relative_url }}" lang="en" hreflang="en" aria-current="true">English</a>
 <a href="{{ '/zh/travel/' | relative_url }}" lang="zh-Hans" hreflang="zh-Hans">中文</a>
-<a href="{{ '/ja/' | relative_url }}" lang="ja" hreflang="ja">日本語</a>
-<a href="{{ '/ko/' | relative_url }}" lang="ko" hreflang="ko">한국어</a>
 </nav></div></header><main id="main-en-travel" class="wrap" tabindex="-1">
 <article class="page"><header class="page-head"><p class="eyebrow">04 / Places</p><h1>Travel</h1><p class="lede">A place for trips, walks, and photographs.</p></header><div class="content">{% assign entries = site.categories['travel'] %}{% assign has_entries = false %}{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'en' %}{% assign has_entries = true %}{% endif %}{% endfor %}
 {% if has_entries %}<div class="list">{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'en' %}<article class="row"><div class="kicker">{{ post.date | date: "%Y-%m" }}</div><div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div></article>{% endif %}{% endfor %}</div>{% endif %}{% unless has_entries %}<p class="bare">I’ll add the first travel entry here.</p>{% endunless %}</div></article></main><footer class="foot wrap"><span>Chen Wang · Personal website</span><a href="{{ '/' | relative_url }}">Back to home ↑</a></footer>

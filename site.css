@@ -43,3 +43,18 @@ nav a{font-size:.83rem}
 @media(max-width:880px){.wrap{width:calc(100% - 64px)}.mast-right{justify-content:flex-end;gap:.7rem}.portrait{min-height:310px}.hero{gap:2rem}.section-index a{padding-inline:.55rem}}
 @media(max-width:760px){.wrap{width:calc(100% - 40px)}.mast{min-height:0;gap:.55rem}.mast-right{justify-content:flex-start;gap:.5rem .85rem}.hero{grid-template-columns:1fr;gap:1.5rem;padding:2.35rem 0 1.65rem}.hero h1{font-size:clamp(3.15rem,10vw,5rem)}.portrait{width:100%;min-height:0;max-width:none;justify-self:stretch;padding:1.1rem .9rem .8rem}.portrait img{width:clamp(122px,31vw,176px)}.section-index{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:1.3rem}.section-index a,.section-index a:first-child{padding:.6rem .45rem}.home-feature{gap:.5rem;grid-template-columns:1fr;margin-bottom:1.8rem}}
 @media(max-width:350px){.wrap{width:calc(100% - 28px)}.section-index{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Bilingual academic profile */
+.hero{gap:clamp(2rem,6.5vw,6rem);align-items:center;padding-block:clamp(2.25rem,5vw,4.65rem) 2.7rem}
+.hero h1{font-size:clamp(3.2rem,6.1vw,5.15rem);letter-spacing:-.052em}
+.hero .lede{font-size:clamp(1.35rem,2.45vw,1.8rem)}
+.hero .summary{max-width:30rem}
+.portrait{background:none;min-height:0;width:auto;padding:0;border:0;justify-self:center}
+.portrait img{width:clamp(142px,18vw,213px);height:auto;border-radius:4px;box-shadow:0 6px 16px #25475d17}
+.portrait figcaption{margin:.1rem 0 0}
+.academic-overview{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,6.5vw,6rem);border-top:1px solid var(--rule);padding:1.8rem 0 2.75rem}
+.academic-overview h2{font-size:clamp(1.6rem,2.65vw,2.05rem);margin-bottom:.52rem}
+.academic-overview p{max-width:28rem;color:var(--muted)}
+.academic-overview a{font-size:.92rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:1.6rem;padding-bottom:1.75rem}.portrait{justify-self:start}.portrait img{width:clamp(135px,37vw,167px)}.academic-overview{grid-template-columns:1fr;padding-top:1.35rem;padding-bottom:2rem}}

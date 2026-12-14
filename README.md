@@ -1,6 +1,6 @@
 # Chen Wang · Personal website
 
-Independent multilingual GitHub Pages site. The home page is `index.html`; other pages are named by language and section. All pages use the shared `site.css`. The Jekyll permalinks near the top of each file are the public URLs.
+Independent bilingual GitHub Pages site. The home page is `index.html`; other pages are named by language and section. All pages use the shared `site.css`. The Jekyll permalinks near the top of each file are the public URLs.
 
 ## Post an entry
 

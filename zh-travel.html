@@ -12,10 +12,8 @@ permalink: /zh/travel/
 <a href="{{ '/zh/notes/' | relative_url }}">随记</a>
 </nav>
 <nav class="languages" aria-label="语言">
-<a href="{{ '/travel/' | relative_url }}" lang="en" hreflang="en">EN</a>
+<a href="{{ '/travel/' | relative_url }}" lang="en" hreflang="en">English</a>
 <a href="{{ '/zh/travel/' | relative_url }}" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">中文</a>
-<a href="{{ '/ja/' | relative_url }}" lang="ja" hreflang="ja">日本語</a>
-<a href="{{ '/ko/' | relative_url }}" lang="ko" hreflang="ko">한국어</a>
 </nav></div></header><main id="main-zh-travel" class="wrap" tabindex="-1">
 <article class="page"><header class="page-head"><p class="eyebrow">04 / 到过的地方</p><h1>旅行</h1><p class="lede">出游、散步和沿途拍的照片。</p></header><div class="content">{% assign entries = site.categories['travel'] %}{% assign has_entries = false %}{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'zh' %}{% assign has_entries = true %}{% endif %}{% endfor %}
 {% if has_entries %}<div class="list">{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'zh' %}<article class="row"><div class="kicker">{{ post.date | date: "%Y-%m" }}</div><div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div></article>{% endif %}{% endfor %}</div>{% endif %}{% unless has_entries %}<p class="bare">第一篇旅行记录会放在这里。</p>{% endunless %}</div></article></main><footer class="foot wrap"><span>王晨 · 个人网站</span><a href="{{ '/zh/' | relative_url }}">返回首页 ↑</a></footer>

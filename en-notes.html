@@ -12,10 +12,8 @@ permalink: /notes/
 <a href="{{ '/notes/' | relative_url }}" aria-current="page">Notes</a>
 </nav>
 <nav class="languages" aria-label="Language">
-<a href="{{ '/notes/' | relative_url }}" lang="en" hreflang="en" aria-current="true">EN</a>
+<a href="{{ '/notes/' | relative_url }}" lang="en" hreflang="en" aria-current="true">English</a>
 <a href="{{ '/zh/notes/' | relative_url }}" lang="zh-Hans" hreflang="zh-Hans">中文</a>
-<a href="{{ '/ja/' | relative_url }}" lang="ja" hreflang="ja">日本語</a>
-<a href="{{ '/ko/' | relative_url }}" lang="ko" hreflang="ko">한국어</a>
 </nav></div></header><main id="main-en-notes" class="wrap" tabindex="-1">
 <article class="page"><header class="page-head"><p class="eyebrow">05 / A notebook</p><h1>Notes</h1><p class="lede">Short reflections, open questions, and ideas I want to come back to.</p></header><div class="content"><p>Some entries may grow out of research or a book. Others will be about an ordinary day. Longer reading notes have their own <a href="{{ '/reading/' | relative_url }}">Reading page</a>.</p>{% assign entries = site.categories['notes'] %}{% assign has_entries = false %}{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'en' %}{% assign has_entries = true %}{% endif %}{% endfor %}
 {% if has_entries %}<div class="list">{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'en' %}<article class="row"><div class="kicker">{{ post.date | date: "%Y-%m" }}</div><div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div></article>{% endif %}{% endfor %}</div>{% endif %}</div></article></main><footer class="foot wrap"><span>Chen Wang · Personal website</span><a href="{{ '/' | relative_url }}">Back to home ↑</a></footer>

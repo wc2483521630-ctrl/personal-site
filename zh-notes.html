@@ -12,10 +12,8 @@ permalink: /zh/notes/
 <a href="{{ '/zh/notes/' | relative_url }}" aria-current="page">随记</a>
 </nav>
 <nav class="languages" aria-label="语言">
-<a href="{{ '/notes/' | relative_url }}" lang="en" hreflang="en">EN</a>
+<a href="{{ '/notes/' | relative_url }}" lang="en" hreflang="en">English</a>
 <a href="{{ '/zh/notes/' | relative_url }}" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">中文</a>
-<a href="{{ '/ja/' | relative_url }}" lang="ja" hreflang="ja">日本語</a>
-<a href="{{ '/ko/' | relative_url }}" lang="ko" hreflang="ko">한국어</a>
 </nav></div></header><main id="main-zh-notes" class="wrap" tabindex="-1">
 <article class="page"><header class="page-head"><p class="eyebrow">05 / 日常笔记</p><h1>随记</h1><p class="lede">短一点的想法、还没想清楚的问题，或想记下来的一件事。</p></header><div class="content"><p>有些从研究或书里来，有些只是当天想到的。较完整的读书笔记放在<a href="{{ '/zh/reading/' | relative_url }}">阅读页</a>。</p>{% assign entries = site.categories['notes'] %}{% assign has_entries = false %}{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'zh' %}{% assign has_entries = true %}{% endif %}{% endfor %}
 {% if has_entries %}<div class="list">{% for post in entries %}{% assign language = post.site_language | default: 'en' %}{% if language == 'zh' %}<article class="row"><div class="kicker">{{ post.date | date: "%Y-%m" }}</div><div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div></article>{% endif %}{% endfor %}</div>{% endif %}</div></article></main><footer class="foot wrap"><span>王晨 · 个人网站</span><a href="{{ '/zh/' | relative_url }}">返回首页 ↑</a></footer>
